@@ -1,14 +1,24 @@
-👋 Hello, I’m Mubashir Ali!
-🌐 Passionate about Web Development | Focused on creating efficient, user-friendly solutions
-🌱 Currently learning: Laravel and exploring advanced web frameworks
-💻 Open to collaborate on: Laravel and React projects, especially those focused on full-stack solutions
-📜 Skills: HTML, CSS, JavaScript, Laravel (beginner), React (beginner)
-🎯 Goals: To deepen my expertise in Laravel and become proficient in building scalable, secure web applications.
-📧 Reach me at: mubashirali535@gmail.com
-😄 Pronouns: He/Him
-⚡ Fun fact: I believe in making the web a better place, one project at a time!
+# Hi, I'm Mubashir Ali 👋
 
-<!---
-mubashirali535/mubashirali535 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Hydropower Plant Operator | Python & Machine Learning | Predictive Maintenance**
+
+I work as a plant operator at a hydropower station, where I see turbines, generators and bearings in daily operation. I combine this field experience with Python and machine learning to build tools for machine health monitoring and failure prediction.
+
+### 🔧 Featured Projects
+
+- **[Predictive Maintenance Control Center](https://github.com/mubashirali535/predictive-maintenance-control-center)**: real-time failure-risk monitoring with FastAPI, React, WebSockets and a Random Forest model
+- **[DocChat AI](https://github.com/mubashirali535/DocChatAi)**: RAG app. Upload a document, ask questions, get answers from its content
+- **[Building Cooling Load Prediction](https://github.com/mubashirali535/building-cooling-load-fastapi)**: ML regression with a FastAPI backend and web frontend
+- **[Predictive Maintenance Classification](https://github.com/mubashirali535/Predictive-Maintenance-Classification)**: Random Forest failure classifier with Streamlit
+
+### 🛠️ Skills
+
+Python · Pandas · NumPy · Scikit-learn · FastAPI · Streamlit · React · Git
+
+### 🎓 Education
+
+BSc Mechanical Engineering Technology (UET Lahore) · MCS (Virtual University of Pakistan)
+
+### 📫 Contact
+
+mubashirali535@gmail.com · [LinkedIn](https://www.linkedin.com/in/mubashir-ali-engineer)
