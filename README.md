@@ -8,8 +8,8 @@ I work as a plant operator at a hydropower station, where I see turbines, genera
 
 - **[Predictive Maintenance Control Center](https://github.com/mubashirali535/predictive-maintenance-control-center)**: real-time failure-risk monitoring with FastAPI, React, WebSockets and a Random Forest model
 - **[DocChat AI](https://github.com/mubashirali535/DocChatAi)**: RAG app. Upload a document, ask questions, get answers from its content
-- **[Building Cooling Load Prediction](https://github.com/mubashirali535/building-cooling-load-fastapi)**: ML regression with a FastAPI backend and web frontend
-- **[Predictive Maintenance Classification](https://github.com/mubashirali535/Predictive-Maintenance-Classification)**: Random Forest failure classifier with Streamlit
+- **[Building Cooling Load Prediction](https://github.com/mubashirali535/building-cooling-load-fastapi)**: ML regression with a FastAPI backend and web frontend · [Live demo (Streamlit version)](https://building-cooling-load-prediction-wkkbqlhv8aicewsyi7pooc.streamlit.app/)
+- **[Predictive Maintenance Classification](https://github.com/mubashirali535/Predictive-Maintenance-Classification)**: Random Forest failure classifier with Streamlit · [Live demo](https://predictive-maintenance-classification-7xnsxeqvo5udu9ypgms6lm.streamlit.app/)
 
 ### 🛠️ Skills
 
@@ -21,4 +21,4 @@ BSc Mechanical Engineering Technology (UET Lahore) · MCS (Virtual University of
 
 ### 📫 Contact
 
-mubashirali535@gmail.com · [LinkedIn](https://www.linkedin.com/in/mubashir-ali-engineer)
+mubashir.aidev@gmail.com · [LinkedIn](https://www.linkedin.com/in/mubashir-ali-engineer)
